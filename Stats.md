@@ -2,12 +2,16 @@
 
 # Character Stats
 ## Health
-Health represents a 
+### Current Health
+Current Health represents 
+### Maximum Health
+### 
 
 ## Stamina
 Stamina represents a character's ability to perform actions.
 
 ## Pain
+Pain represents a character
 
 # Weapon Stats
 ## Base Hit Score
